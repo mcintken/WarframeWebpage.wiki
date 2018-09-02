@@ -67,7 +67,4 @@ York, Richard. _Web Development with JQuery_. Vol. 1, Wiley, 2015.
 
 ### Appendix/Image of site
 Current Image of what site looks like
-![test](WarframeWebpage/GIT_Images/PS4_0.jpg)
-![test](WarframeWebpage/GIT_Images/PS4_1.jpg)
-![test](WarframeWebpage/GIT_Images/PS4_2.jpg)
-![text](WarframeWebpage/GIT_Images/PS4_3.jpg)
+![PS4Image_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PS4_0.jpg)
