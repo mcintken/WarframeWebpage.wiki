@@ -66,5 +66,23 @@ Robbins, Jennifer Niederst. _Learning Web Design_. 3rd ed., O'Reilly Media, 2007
 York, Richard. _Web Development with JQuery_. Vol. 1, Wiley, 2015.           
 
 ### Appendix/Image of site
-Current Image of what site looks like
 ![PS4Image_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PS4_0.jpg)
+![PS4Image_1](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PS4_1.jpg)
+![PS4Image_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PS4_2.jpg)
+![PS4Image_3](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PS4_3.jpg)
+
+###Top of PC/Xbox1 pages
+![PCImage_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/PC_0.jpg)
+![XB1Image_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/XB1_0.jpg)
+
+###Arcanes & Weapons page
+![ArcImage_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_0.jpg)
+![ArcImage_1](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_1.jpg)
+**Zoomed out overview**   
+![ArcImage_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_2.jpg)
+
+![WeapImage_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_.jpg)
+![WeapImage_1](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_1.jpg)
+![WeapImage_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_2.jpg)
+**Zoomed out Overview**    
+![WeapImage_3](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_3.jpg)
