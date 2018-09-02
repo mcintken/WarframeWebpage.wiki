@@ -78,11 +78,12 @@ York, Richard. _Web Development with JQuery_. Vol. 1, Wiley, 2015.
 ### Arcanes & Weapons page
 ![ArcImage_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_0.jpg)
 ![ArcImage_1](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_1.jpg)
-**Zoomed out overview**   
-![ArcImage_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_2.jpg)
+**Zoomed out overview of Arcanes**   
+![ArcImage_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Arc_2.jpg)   
 
+**Weapons**
 ![WeapImage_0](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_0.jpg)
 ![WeapImage_1](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_1.jpg)
 ![WeapImage_2](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_2.jpg)
-**Zoomed out Overview**    
+**Zoomed out overview of weapons**    
 ![WeapImage_3](https://github.com/mcintken/WarframeWebpage/blob/master/GIT_Images/Weap_3.jpg)
