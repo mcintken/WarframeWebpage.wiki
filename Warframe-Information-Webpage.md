@@ -67,4 +67,4 @@ York, Richard. _Web Development with JQuery_. Vol. 1, Wiley, 2015.
 
 ### Appendix/Image of site
 Current Image of what site looks like
-[https://github.com/mcintken/repository/WaframeWebpage/master/GIT_Images/PS4_0.jpg]
+![](https://github.com/mcintken/repository/WaframeWebpage/master/GIT_Images/PS4_0.jpg)
